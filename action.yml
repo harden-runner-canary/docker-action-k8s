@@ -3,3 +3,5 @@ description: "to test arc k8s-mode"
 runs:
   using: "docker"
   image: "docker://ghcr.io/harden-runner-canary/docker-action-k8s:latest"
+  entrypoint: /script.sh
+  
